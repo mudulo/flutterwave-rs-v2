@@ -1,0 +1,16 @@
+[package]
+name = "flutterwave-rs-v2"
+version = "0.1.0"
+edition = "2021"
+authors = ["Duncan Mudulo <duncanmudulo@gmail.com>"]
+description = "Unofficial Rust SDK for Flutterwave payment API"
+license = "MIT"
+repository = "https://github.com/mudulo/flutterwave-rs-v2"
+keywords = ["flutterwave", "payments", "api", "uganda"]
+categories = ["api-bindings"]
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
