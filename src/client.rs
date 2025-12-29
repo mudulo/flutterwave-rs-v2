@@ -1,5 +1,7 @@
 use crate::error::FlutterwaveError;
-use crate::models::{FlutterwavePaymentRequest, FlutterwavePaymentResponse, FlutterwaveVerificationResponse};
+use crate::models::{
+    FlutterwavePaymentRequest, FlutterwavePaymentResponse, FlutterwaveVerificationResponse,
+};
 use std::env;
 
 /// Flutterwave API client for payment operations
